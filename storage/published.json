@@ -151393,5 +151393,38 @@
       "terminal_entities": [],
       "locations": []
     }
+  },
+  {
+    "title": "44-летняя Бритни Спирс променяла романы на одиночество и назвала себя монахиней",
+    "url": "https://7days.ru/news/44letnyaya-britni-spirs-promenyala-romany-na-odinochestvo-i-nazvala-sebya-monakhiney.htm",
+    "published_at": "2026-12-01T01:30:00+03:00",
+    "source": "7Дней.ru",
+    "event_fingerprint": {
+      "categories": [
+        "relationships"
+      ],
+      "tokens": [
+        "44-летняя",
+        "бритни",
+        "жизни",
+        "личной",
+        "монахиней",
+        "назвала",
+        "одиночество",
+        "певица",
+        "после",
+        "поставила",
+        "променяла",
+        "разводов",
+        "романы",
+        "себя",
+        "спирс",
+        "точку",
+        "трех"
+      ],
+      "terminal_event": null,
+      "terminal_entities": [],
+      "locations": []
+    }
   }
 ]
