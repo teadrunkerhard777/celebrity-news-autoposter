@@ -158,8 +158,7 @@ def _format(news_item, limit, complete_paragraphs):
         if url
         else "🔗 Читать источник"
     )
-    hashtags = " ".join(_editorial_hashtags(news_item))
-    footer = f"{'\n'.join(metadata)}\n\n{link}\n\n{hashtags}"
+    footer = f"{'\n'.join(metadata)}\n\n{link}"
 
     title_budget = max(
         0,
