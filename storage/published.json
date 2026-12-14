@@ -166364,5 +166364,37 @@
       "terminal_entities": [],
       "locations": []
     }
+  },
+  {
+    "title": "Готова все простить: как Юлия Ковальчук сохранила брак с Алексеем Чумаковым",
+    "url": "https://7days.ru/news/gotova-vse-prostit-kak-yuliya-kovalchuk-sokhranila-brak-s-alekseem-chumakovym.htm",
+    "published_at": "2026-12-13T18:50:00+03:00",
+    "source": "7Дней.ru",
+    "event_fingerprint": {
+      "categories": [
+        "relationships"
+      ],
+      "tokens": [
+        "алексеем",
+        "брак",
+        "высказалась",
+        "готова",
+        "жизни",
+        "ковальчук",
+        "кристиана",
+        "личной",
+        "певица",
+        "после",
+        "простить",
+        "рождения",
+        "сохранила",
+        "сына",
+        "чумаковым",
+        "юлия"
+      ],
+      "terminal_event": null,
+      "terminal_entities": [],
+      "locations": []
+    }
   }
 ]
